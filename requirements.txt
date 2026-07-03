@@ -1,0 +1,6 @@
+pydantic
+playwright
+playwright-stealth
+langchain-google-genai
+langchain-core
+python-dotenv
