@@ -1,0 +1,27 @@
+[
+  {
+    "company_name": "Swiggy",
+    "naukri_link": "https://www.naukri.com/swiggy-jobs",
+    "linkedin_profile_link": "https://www.linkedin.com/company/swiggy/"
+  },
+  {
+    "company_name": "Flipkart",
+    "naukri_link": "https://www.naukri.com/flipkart-jobs",
+    "linkedin_profile_link": "https://www.linkedin.com/company/flipkart/"
+  },
+  {
+    "company_name": "Paytm",
+    "naukri_link": "https://www.naukri.com/paytm-jobs",
+    "linkedin_profile_link": "https://www.linkedin.com/company/paytm/"
+  },
+  {
+    "company_name": "CRED",
+    "naukri_link": "https://www.naukri.com/cred-jobs",
+    "linkedin_profile_link": "https://www.linkedin.com/company/cred/"
+  },
+  {
+    "company_name": "Nykaa",
+    "naukri_link": "https://www.naukri.com/nykaa-jobs",
+    "linkedin_profile_link": "https://www.linkedin.com/company/nykaa/"
+  }
+]
